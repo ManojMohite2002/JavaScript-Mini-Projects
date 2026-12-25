@@ -7,7 +7,7 @@ const status = page => page.locator('#status');
 test('Category, search, empty state and theme', async ({page}) => {
   await page.goto('/');
   await page.getByLabel('Category').selectOption('games');
-  await expect(page.locator('article:visible')).toHaveCount(3);
+  await expect(page.locator('article:visible')).toHaveCount(6);
   await page.getByRole('searchbox').fill('quiz');
   await expect(page.locator('article:visible')).toHaveCount(1);
   await button(page,'Light mode').click();
@@ -18,11 +18,11 @@ test('Category, search, empty state and theme', async ({page}) => {
 });
 
 for (const width of [360, 1280]) {
-  test('Gallery and all eight projects fit ' + width, async ({page}) => {
+  test('Gallery and all twenty projects fit ' + width, async ({page}) => {
     await page.setViewportSize({width,height:800});
     await page.goto('/');
     const paths = await page.locator('.go').evaluateAll(links => links.map(link => link.href));
-    expect(paths).toHaveLength(8);
+    expect(paths).toHaveLength(20);
     for (const path of ['/',...paths]) {
       await page.goto(path);
       if (path !== '/') await expect(page.locator('#lab button').first()).toBeVisible();
@@ -114,4 +114,20 @@ test('Leap day age and invalid order', async ({page}) => {
     await button(page,'Find age').click();
     await expect(status(page)).toHaveText(result);
   }
+});
+
+test('New calculator cases', async ({page}) => {
+  for (const [id,label,result] of [['split','Split','33.34'],['currency','Convert','800.00'],['distance','Convert','0.6214']]) {
+    await open(page,'calculators/'+id);
+    await button(page,label).click();
+    await expect(status(page)).toContainText(result);
+  }
+});
+
+test('Preview dialog', async ({page}) => {
+  await page.goto('/');
+  await page.getByRole('button',{name:'Preview'}).first().click();
+  await expect(page.frameLocator('iframe').locator('.board')).toBeVisible();
+  await button(page,'Close preview').click();
+  await expect(page.locator('dialog')).not.toBeVisible();
 });

@@ -2,7 +2,13 @@
 
 <div align="center">
 
-**8 projects** &nbsp; / &nbsp; **3 categories** &nbsp; / &nbsp; **11 Chromium checks**
+[![Checks](https://github.com/ManojMohite2002/JavaScript-Mini-Projects/actions/workflows/gallery.yml/badge.svg)](https://github.com/ManojMohite2002/JavaScript-Mini-Projects/actions/workflows/gallery.yml) &nbsp; **Vanilla JS / Chromium** &nbsp; · &nbsp; [**Explore the expanded guide →**](GUIDE.md)
+
+</div>
+
+<div align="center">
+
+**20 projects** &nbsp; / &nbsp; **3 categories** &nbsp; / &nbsp; **13 Chromium checks**
 
 [Project guides](#project-guides) · [Practice](exercises/README.md) · [Add a project](CONTRIBUTING.md)
 
@@ -26,6 +32,18 @@ For consistent task and theme storage, use Node.js 22 and run `npm start` from t
 | [Task list](projects/utilities/tasks/README.md) | utilities | DOM updates and local storage | Intermediate |
 | [JavaScript quiz](projects/games/quiz/README.md) | games | Arrays and control flow | Beginner |
 | [Age calculator](projects/calculators/age/README.md) | calculators | Calendar boundaries and validation | Intermediate |
+| [World clock](projects/utilities/clock/README.md) | utilities | Time zones | Beginner |
+| [Countdown](projects/utilities/countdown/README.md) | utilities | Timers | Beginner |
+| [Pomodoro](projects/utilities/pomodoro/README.md) | utilities | Timers | Beginner |
+| [Notes pad](projects/utilities/notes/README.md) | utilities | Local storage | Beginner |
+| [Color studio](projects/utilities/color/README.md) | utilities | Hexadecimal | Beginner |
+| [Weather widget](projects/utilities/weather/README.md) | utilities | Object lookup | Beginner |
+| [Currency practice](projects/calculators/currency/README.md) | calculators | Exchange ratios | Beginner |
+| [Distance converter](projects/calculators/distance/README.md) | calculators | Unit factors | Beginner |
+| [Expense splitter](projects/calculators/split/README.md) | calculators | Integer division | Beginner |
+| [Typing sprint](projects/games/typing/README.md) | games | Text comparison | Intermediate |
+| [Memory pairs](projects/games/pairs/README.md) | games | State machines | Intermediate |
+| [Signal trail](projects/games/trail/README.md) | games | Grid coordinates | Intermediate |
 
 ## How the projects work
 
@@ -47,3 +65,13 @@ npm test
 ```
 
 [Read the test scenarios](tests/gallery.spec.js) · [Roadmap](ROADMAP.md)
+
+## Learning library
+
+[Java Learning](https://github.com/ManojMohite2002/Java-Learning) · [Spring Framework Learning](https://github.com/ManojMohite2002/Spring-Framework-Learning) · [Web Development Learning](https://github.com/ManojMohite2002/Web-Development-Learning) · [SQL Learning](https://github.com/ManojMohite2002/SQL-Learning) · [Computer Science Fundamentals](https://github.com/ManojMohite2002/Computer-Science-Fundamentals)
+
+[Manoj Mohite](https://github.com/ManojMohite2002) · [NetSuite field notes](https://github.com/ManojMohite2002/NetSuite-Learning)
+
+### Credits and reuse
+
+This collection contains AI-assisted teaching examples and exercises revisiting earlier personal projects. It uses fictional scenarios. The [MIT License](LICENSE-CODE.txt) applies to original source code, tests and scripts only. Standalone lessons, prose, datasets and artwork are excluded. Dependencies retain their own licenses.

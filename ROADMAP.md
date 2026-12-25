@@ -1,7 +1,5 @@
-# Future experiments
+# Gallery roadmap
 
 [Home](README.md)
 
-- [ ] A currency calculator with explicitly dated sample rates
-- [ ] Keyboard shortcuts for the stopwatch
-- [ ] An original grid game with adjustable speed and touch controls
+All 20 entries have local demos. Next experiments include adjustable game speed, a keyboard shortcut guide and additional assistive technology testing.
