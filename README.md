@@ -20,6 +20,16 @@ Download and extract this repository, then open **index.html** in your browser. 
 
 For consistent task and theme storage, use Node.js 22 and run `npm start` from the root. Visit [localhost:4173](http://127.0.0.1:4173/). No package installation is required to use the gallery. Browser storage on file URLs may behave differently.
 
+### Three quick checks for the gallery
+
+| Open | Try | Expected behavior |
+| --- | --- | --- |
+| Calculator | Add 0.1 and 0.2, then try dividing by zero | The sum displays as 0.3 and division by zero shows a warning |
+| Tic-tac-toe | Finish a winning row, click another square and restart | The win locks the board until restart |
+| Gallery | Search for something that matches no projects, then clear the search | An empty state appears and the cards return |
+
+[See the corresponding Playwright assertions](tests/gallery.spec.js)
+
 ## Project guides
 
 | Project | Category | Practice | Level |
